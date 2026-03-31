@@ -1,0 +1,11 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Downloads folder
+downloads/
+
+#instagram cookies from Get cookies.txt LOCALLY
+instagram_cookies.txt
